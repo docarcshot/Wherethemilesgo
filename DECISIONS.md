@@ -13,6 +13,18 @@ This is the shared, spoiler-free record. The initial entries summarize the creat
 | D07 | Keep game programming on hold through the paper design review. | Validate the intended experience before selecting an engine. |
 | D08 | Codex covers gameplay, balance, route testing and integration. Claude provides independent story review. | Keep handoffs between two roles and remove the extra dependency. |
 
+## R2 public review | P01, P02 and P05
+
+[Claude’s paper review](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8114839921) informed these decisions. They extend D05 and D07. No live playtest is implied.
+
+| ID | Decision | Why |
+| --- | --- | --- |
+| D09 | Each essential route instruction needs a repeatable clue at the obstacle and another source available without optional recruits. A required ability must be obtainable on the core route. | A player can skip an encounter, miss a recruit or take a different route without losing access. |
+| D10 | Keep progress and world changes shared across the party. For a conversation referenced later, save who actually heard it. Record a later briefing separately only if it changes a line. | Swapping the lineup must preserve progress without giving anyone a false memory. |
+| D11 | Optional companions may object, reveal a stake or suggest another approach. Preserve access to required information and a strong outcome without them. | Removing a companion should change the perspective without shutting off the best resolution of a required objective. |
+
+A player who understands the mechanism early can act without setting a dialogue flag. Test whether the clue is discoverable and whether lines feel repetitive in observed play.
+
 ## Open decisions
 
-Controls, camera behavior, exact encounter staging, engine, distribution platform and production schedule remain open. No external review is assumed complete. Record only design outcomes that are safe for the creator to read.
+Controls, camera behavior, exact encounter staging, engine, distribution platform and production schedule remain open. The public paper review is recorded. The private review is pending. Record only design outcomes that are safe for the creator to read.
