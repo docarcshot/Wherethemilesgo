@@ -92,7 +92,7 @@ The [P06 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issueco
 | D29 | Use a permanent title-independent project and save key. Keep versioned player data outside the install. Exercise archive and player recovery separately. | A rename or rollback should leave the last working save reachable. Only the project archive has been restored in this study. |
 | D30 | Revisit music with overlapping instrumental lines and an arrangement that changes over time. Keep routine effects under D26. | The first sound sketch was too sparse to define the soundtrack. |
 
-The [title proposal](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8126568109) is suitable for consideration as a working title. “A Map of Missing Miles” remains a candidate pending the creator's direction. No rename or availability determination was made.
+The P07 [title proposal](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8126568109) introduced *A Map of Missing Miles* as a candidate. D34 records the creator’s subsequent choice.
 
 ## P08 | First playable scope
 
@@ -103,6 +103,12 @@ The [P07 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issueco
 | D31 | Use a separate five to ten minute practice area with two travelers, direct movement, conversation, field magic, one visible turn-based encounter and a saved return. Build the fight at H04B, then persistence at H05. | Test the transition between movement and tactical commands early. Reuse the rules when testing earned abilities and a rematch in 0.2. |
 | D32 | Show an incoming attack, the remaining command and the reaction cost before confirming a pass. Include a case where the receiver still faces damage. | The reference check found 52 catches among 1,038 legal choices. None left the receiver under threat. The consequence was invisible. |
 | D33 | Keep practice and campaign progress separate. Validate the profile, preserve one complete result or the safe prior checkpoint and measure real effort at H08. | A practice save must never grant premature progress. Test interruption, recovery and a fresh launch separately from archive recovery. |
+
+## D34 | Working title for H01 onward
+
+The creator chose [*Missing Miles*](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8127631583). The shorter title keeps the sense of mystery without suggesting a mapmaking mechanic. Use *Missing Miles* in new materials and on the title screen. This supersedes *Where the Miles Go* and the longer P07 proposal.
+
+Keep the repository URL, prior filenames and the permanent project and save keys from D29. Title availability has not been checked for release.
 
 ## Open decisions
 

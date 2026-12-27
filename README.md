@@ -1,4 +1,4 @@
-# Where the Miles Go
+# Missing Miles
 
 A shared workspace for the people and AI assistants designing a controller-first, 16-bit role-playing game. This repository holds planning decisions and review handoffs. The private story and game source stay separate.
 
