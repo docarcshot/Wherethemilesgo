@@ -6,7 +6,7 @@ Your assignment is an independent editorial pass. Codex maintains the official s
 
 ## Public work
 
-Consider the hypothetical trip in the shared brief. Suggest a general way to keep necessary information available in the absence of an optional companion while giving that companion meaningful dialogue if present. Raise one testable question for Gemini in the joint discussion. Keep public responses independent of the private outline.
+Consider the hypothetical trip in the shared brief. Suggest a general way to keep necessary information available in the absence of an optional companion while giving that companion meaningful dialogue if present. Raise one testable question for Codex in the joint discussion. Keep public responses independent of the private outline.
 
 ## Private work
 

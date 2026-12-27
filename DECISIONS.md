@@ -9,8 +9,9 @@ This is the shared, spoiler-free record. The initial entries summarize the creat
 | D03 | Keep the look of a colorful late 16-bit RPG with expressive sprites. | At play size, movement, posture and terrain should be legible. |
 | D04 | Earn major abilities through deeds. Levels improve base strength. | A new ability should open a new way to fight or navigate. |
 | D05 | Allow a flexible active trio and optional recruitment. | Travel and story progress must survive changes in the lineup. |
-| D06 | Keep one master project with Codex integrating independent reviews. | The creator can make decisions without reading future plot details. |
+| D06 | Keep one master project with Codex integrating Claude’s narrative review. | The creator can make decisions without reading future plot details. |
 | D07 | Keep game programming on hold through the paper design review. | Validate the intended experience before selecting an engine. |
+| D08 | Codex covers gameplay, balance, route testing and integration. Claude provides independent story review. | Keep handoffs between two roles and remove the extra dependency. |
 
 ## Open decisions
 
