@@ -1,6 +1,6 @@
 # Roadmap | R2
 
-P06 is complete as a preproduction study. P07 is next for engine and workflow selection. A short rules demonstration exists. Programming starts after P08. The engine and release platform remain open.
+P07 selected Godot 4.8 with typed GDScript and an offline Windows 11 x64 first target. P08 is the review before programming. The existing rules demo is unchanged. Storefront and other targets remain open.
 
 ## Work queue
 
@@ -12,10 +12,10 @@ P06 is complete as a preproduction study. P07 is next for engine and workflow se
 | P04 | Controller, camera and interruption studies complete on paper | P02 | Codex |
 | P05 | Two paper walkthroughs, party changes and recovery checks complete | P03 and P04 | Codex |
 | P06 | Art, framing and sound studies with scope estimates complete | P03 and P04 | Codex |
-| P07 | Ready. Choose one engine, content workflow and initial target | P05 and P06 | Codex |
-| P08 | Check the opening against the design and agree on the first build | P07 | Codex and creator |
+| P07 | Engine, authoring workflow, first target and recovery plan selected | P05 and P06 | Codex |
+| P08 | Ready. Check the opening against the design and agree on the first build | P07 | Codex and creator |
 
-Codex owns P07. Compare the same small sample in each candidate workflow. Include a walk cycle, layered doorway, readable turn forecast, an ambient loop and short sound effects. Check controller support, save recovery, cost to author a second area, target hardware, export and backup. Treat the practice artwork and cost ranges as study inputs. Live readability and timing still require a build.
+Codex and the creator own P08. Check the private opening, scope and cost against the intended first five to ten minutes of playable testing. Give the creator a spoiler-free scope with explicit exclusions and a decision on starting H01. The current evidence covers data imports, static layout records, data exports and developer archive recovery. Windows launch, controller feel, running performance and real player saves remain untested. Keep the music direction open.
 
 ## Later milestones
 

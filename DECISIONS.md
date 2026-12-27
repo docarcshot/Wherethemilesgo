@@ -81,6 +81,19 @@ The [P05 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issueco
 | D25 | Pin the feet, allow extra space for action poses and change foreground order at an entrance. Keep a static arrow, slot number, action state and incoming effect visible through substitution. | Hair, tools and overlapping travelers extend past the footprint. A changing occupant must not obscure a pending threat. |
 | D26 | Audition CC0 effects first for routine sounds. Keep a per-file license and origin record. Plan original music and distinct sounds for key actions. Test costs on a small set first. | Selecting and mixing existing clips still takes work. The first estimate assumes a fit that has yet to be heard in play. |
 
+## P07 | Engine choice and first target
+
+The [P06 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8126485277) set the comparison. The headless checks covered static data. The second-area estimates overlap and are planning assumptions.
+
+| ID | Decision | Reason |
+| --- | --- | --- |
+| D27 | Choose standard Godot 4.8, typed GDScript and the Compatibility renderer. First target is an offline Windows 11 x64 build for controller and keyboard. | Editing placement, collision, animation and foreground together reduces the need for a separate preview tool. Translating the existing JavaScript rules is the principal cost. |
+| D28 | Keep authored maps in scenes with typed IDs pointing to separate event and text records. Check fallback, interruption and single-use consequences before staging an approved build. | An ordinary new room or event should reuse existing rules. Compare actual editing time at H08. |
+| D29 | Use a permanent title-independent project and save key. Keep versioned player data outside the install. Exercise archive and player recovery separately. | A rename or rollback should leave the last working save reachable. Only the project archive has been restored in this study. |
+| D30 | Revisit music with overlapping instrumental lines and an arrangement that changes over time. Keep routine effects under D26. | The first sound sketch was too sparse to define the soundtrack. |
+
+The [title proposal](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8126568109) is suitable for consideration as a working title. “A Map of Missing Miles” remains a candidate pending the creator's direction. No rename or availability determination was made.
+
 ## Open decisions
 
-Controller feel, final art scale, exact encounter staging, engine, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02 through P06 and the R2 follow-up are complete on paper. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
+Controller feel, final art scale, exact encounter staging, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02 through P07 and the R2 follow-up are complete as preproduction studies. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
