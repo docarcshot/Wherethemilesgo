@@ -1,6 +1,6 @@
 # Roadmap | R2
 
-P05 is complete on paper. P06 is next for the art and sound estimate. A short rules demonstration exists. Programming starts after P08. The engine and release platform remain open.
+P06 is complete as a preproduction study. P07 is next for engine and workflow selection. A short rules demonstration exists. Programming starts after P08. The engine and release platform remain open.
 
 ## Work queue
 
@@ -11,11 +11,11 @@ P05 is complete on paper. P06 is next for the art and sound estimate. A short ru
 | P03 | Spatial atlas and route checks complete on paper | P02 | Codex |
 | P04 | Controller, camera and interruption studies complete on paper | P02 | Codex |
 | P05 | Two paper walkthroughs, party changes and recovery checks complete | P03 and P04 | Codex |
-| P06 | Ready. Estimate sprite, environment, interface and sound work | P03 and P04 | Codex |
-| P07 | Choose one engine, content workflow and initial target | P05 and P06 | Codex |
+| P06 | Art, framing and sound studies with scope estimates complete | P03 and P04 | Codex |
+| P07 | Ready. Choose one engine, content workflow and initial target | P05 and P06 | Codex |
 | P08 | Check the opening against the design and agree on the first build | P07 | Codex and creator |
 
-Both walks used the same endpoints and included an earned ability. The paper review covered retreat, retry, reversal, save records and changed lineups. The separate party model checks only the roster rules. P06 should compare the two tile sizes with actual silhouettes, large text and a pending attack. Check whether a player can still read the threat after the occupant changes, including with sound off. Estimate the art and sound work by scene privately. Codex owns P06. Reading, timing and gamepad behavior still need observation in a build.
+Codex owns P07. Compare the same small sample in each candidate workflow. Include a walk cycle, layered doorway, readable turn forecast, an ambient loop and short sound effects. Check controller support, save recovery, cost to author a second area, target hardware, export and backup. Treat the practice artwork and cost ranges as study inputs. Live readability and timing still require a build.
 
 ## Later milestones
 

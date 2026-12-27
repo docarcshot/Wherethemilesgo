@@ -71,6 +71,16 @@ The [P04 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issueco
 | D22 | In P05 and later tests, check the return with someone who heard a conversation firsthand, someone briefed later and someone who missed it. Use the physical result to determine access. | Two runs that both skipped a conversation missed a condition that incorrectly blocked a valid return. Knowledge can change a reply without changing access. |
 | D23 | Distinguish Back, Undo and leaving partial work. Show what leaving would reset and default to staying. A save keeps an eligible action reversible until the player actually uses its result. | A player should know when a choice becomes final. Canceling a preview or writing a save must not commit the change. |
 
+## P06 | Art and sound
+
+The [P05 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8116431164) asked about substitutions and readability with sound off. The layout comparisons are static. No observer or gamepad results are claimed.
+
+| ID | Decision | Reason |
+| --- | --- | --- |
+| D24 | Begin with 16-pixel tiles at 320 by 180 and a 640 by 360 layer for actors and lettering. Recheck moving sprites before locking the scale. | Using measured standing bounds, five four-pixel camera corrections preserved all 41 large-text compositions. The 20-pixel trial preserved 34. |
+| D25 | Pin the feet, allow extra space for action poses and change foreground order at an entrance. Keep a static arrow, slot number, action state and incoming effect visible through substitution. | Hair, tools and overlapping travelers extend past the footprint. A changing occupant must not obscure a pending threat. |
+| D26 | Audition CC0 effects first for routine sounds. Keep a per-file license and origin record. Plan original music and distinct sounds for key actions. Test costs on a small set first. | Selecting and mixing existing clips still takes work. The first estimate assumes a fit that has yet to be heard in play. |
+
 ## Open decisions
 
-Controller feel, final art scale, exact encounter staging, engine, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02 through P05 and the R2 follow-up are complete on paper. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
+Controller feel, final art scale, exact encounter staging, engine, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02 through P06 and the R2 follow-up are complete on paper. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
