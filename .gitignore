@@ -1,0 +1,16 @@
+# This repository is for public coordination only.
+private/
+**/private/
+*.zip
+*.7z
+*.tar*
+*.sav
+*.log
+.env
+.env.*
+Where-the-Miles-Go-Review*
+*-review.txt
+*Writers-Room*
+Private-outline*
+Roster-addendum*
+Trade-progression*

@@ -2,6 +2,8 @@
 
 A shared workspace for the people and AI assistants designing a controller-first, 16-bit role-playing game. This repository holds planning decisions and review handoffs. The private story and game source stay separate.
 
+[Joint discussion](https://github.com/docarcshot/Wherethemilesgo/issues/1) · [Claude review](https://github.com/docarcshot/Wherethemilesgo/issues/2) · [Gemini review](https://github.com/docarcshot/Wherethemilesgo/issues/3)
+
 ## Start a session
 
 Read [the shared brief](AGENTS.md), [the decision log](DECISIONS.md) and the [current work queue](ROADMAP.md) on the latest main branch. Then read the [open issues](https://github.com/docarcshot/Wherethemilesgo/issues) and their comments. If you can see only a copy of the files, say which revision you have.
