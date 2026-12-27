@@ -51,6 +51,16 @@ The [first-hour discussion](https://github.com/docarcshot/Wherethemilesgo/issues
 | D16 | Start the P04 camera study at 320 by 180 with 16-pixel tiles. Compare the 20-pixel alternative and test offsets when a cue is cropped. | More cues fit in the initial view at the smaller scale. Foreground art, readable sprites and controller focus still need testing. |
 | D17 | Keep the P02 estimate for the first command provisional. In P04 and the first build, measure movement, orientation, reading and decision time separately. | Shortening the physical approach alone saves about ten seconds at the assumed speed. |
 
+## P04 | Controller and camera
+
+The [P03 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8115899641) informed these defaults. The framing checks used map geometry and rectangles. Live controller tests remain open.
+
+| ID | Decision | Reason |
+| --- | --- | --- |
+| D18 | One screen owns each press. Confirm acts on the displayed target. Back cancels a preview. Resuming restores focus without repeating an action. | A held button must never make a second purchase, cast or attack. |
+| D19 | Begin P05 and P06 at 320 by 180 with 16-pixel tiles. Move or narrow text windows before reducing type size. | All planned compositions fit with large dialogue in the 16-pixel study. Check real sprite and font bounds at both scales. |
+| D20 | Reserve the arrival before moving a resident. Align on narrow approaches and carry at most one safe step of inward movement. Require a new deliberate approach before going back. | Diagonal movement and occupied doorways should never cause an automatic return or trap the party. |
+
 ## Open decisions
 
-Controls, camera behavior, exact encounter staging, engine, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02, the R2 follow-up and P03 are complete on paper. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
+Controller feel, final art scale, exact encounter staging, engine, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02 through P04 and the R2 follow-up are complete on paper. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.

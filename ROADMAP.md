@@ -1,6 +1,6 @@
 # Roadmap | R2
 
-P03 is complete on paper. P04 is next for controller input and camera behavior. A short rules demonstration exists. Programming starts after P08. The engine and release platform remain open.
+P04 is complete on paper. P05 is next for the full walkthrough. P06 can begin its art and sound study. A short rules demonstration exists. Programming starts after P08. The engine and release platform remain open.
 
 ## Work queue
 
@@ -9,13 +9,13 @@ P03 is complete on paper. P04 is next for controller input and camera behavior. 
 | P01 | Private structural review complete | Existing outline | Codex with [Claude](https://github.com/docarcshot/Wherethemilesgo/issues/2) |
 | P02 | First-hour paper plan and route review complete | P01 | Codex |
 | P03 | Spatial atlas and route checks complete on paper | P02 | Codex |
-| P04 | Ready. Map controller input, camera, menus, interruption and recovery | P02 | Codex |
-| P05 | Walk through the trip on paper, including failure and party changes | P03 and P04 | Codex |
-| P06 | Estimate sprite, environment, interface and sound work | P03 and P04 | Codex |
+| P04 | Controller, camera and interruption studies complete on paper | P02 | Codex |
+| P05 | Ready. Walk through the trip on paper, including failure and party changes | P03 and P04 | Codex |
+| P06 | Ready. Estimate sprite, environment, interface and sound work | P03 and P04 | Codex |
 | P07 | Choose one engine, content workflow and initial target | P05 and P06 | Codex |
 | P08 | Check the opening against the design and agree on the first build | P07 | Codex and creator |
 
-The spatial review covered repeatable cues, two ways through the main problem and a shorter return. The route and the original maps stay private. P04 should check the approach from both directions, including when a player skips a conversation. Check focus after cancellation and safe placement when another actor is near a threshold. In P05 trace the full trip with another lineup. Route calculations are design checks. Observed play is still pending. Codex owns the next step.
+The controller design and static framing checks are complete. P05 should follow the same journey with different party lineups, a skipped conversation and a reload. Record where a preview becomes final and which input returns control. P06 should test silhouette and text readability against the proposed frames. Keep all campaign examples and the private atlas off GitHub. Codex owns both tasks. Physical gamepad tests still require a build.
 
 ## Later milestones
 
