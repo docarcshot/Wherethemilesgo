@@ -1,6 +1,6 @@
 # Roadmap | R2
 
-P04 is complete on paper. P05 is next for the full walkthrough. P06 can begin its art and sound study. A short rules demonstration exists. Programming starts after P08. The engine and release platform remain open.
+P05 is complete on paper. P06 is next for the art and sound estimate. A short rules demonstration exists. Programming starts after P08. The engine and release platform remain open.
 
 ## Work queue
 
@@ -10,12 +10,12 @@ P04 is complete on paper. P05 is next for the full walkthrough. P06 can begin it
 | P02 | First-hour paper plan and route review complete | P01 | Codex |
 | P03 | Spatial atlas and route checks complete on paper | P02 | Codex |
 | P04 | Controller, camera and interruption studies complete on paper | P02 | Codex |
-| P05 | Ready. Walk through the trip on paper, including failure and party changes | P03 and P04 | Codex |
+| P05 | Two paper walkthroughs, party changes and recovery checks complete | P03 and P04 | Codex |
 | P06 | Ready. Estimate sprite, environment, interface and sound work | P03 and P04 | Codex |
 | P07 | Choose one engine, content workflow and initial target | P05 and P06 | Codex |
 | P08 | Check the opening against the design and agree on the first build | P07 | Codex and creator |
 
-The controller design and static framing checks are complete. P05 should follow the same journey with different party lineups, a skipped conversation and a reload. Record where a preview becomes final and which input returns control. P06 should test silhouette and text readability against the proposed frames. Keep all campaign examples and the private atlas off GitHub. Codex owns both tasks. Physical gamepad tests still require a build.
+Both walks used the same endpoints and included an earned ability. The paper review covered retreat, retry, reversal, save records and changed lineups. The separate party model checks only the roster rules. P06 should compare the two tile sizes with actual silhouettes, large text and a pending attack. Check whether a player can still read the threat after the occupant changes, including with sound off. Estimate the art and sound work by scene privately. Codex owns P06. Reading, timing and gamepad behavior still need observation in a build.
 
 ## Later milestones
 

@@ -61,6 +61,16 @@ The [P03 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issueco
 | D19 | Begin P05 and P06 at 320 by 180 with 16-pixel tiles. Move or narrow text windows before reducing type size. | All planned compositions fit with large dialogue in the 16-pixel study. Check real sprite and font bounds at both scales. |
 | D20 | Reserve the arrival before moving a resident. Align on narrow approaches and carry at most one safe step of inward movement. Require a new deliberate approach before going back. | Diagonal movement and occupied doorways should never cause an automatic return or trap the party. |
 
+## P05 | Trip and recovery
+
+The [P04 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8116163654) asked for alternate party and recovery checks. The walkthroughs used written states. The existing party model supplied separate formation tests.
+
+| ID | Decision | Reason |
+| --- | --- | --- |
+| D21 | In P05 and P06, show the pending threat, remaining turn and reaction together before a pass or swap. Recalculate the forecast for the incoming ally using what remains in that slot. | Testing after the threat had passed hid the cost of the swap. |
+| D22 | In P05 and later tests, check the return with someone who heard a conversation firsthand, someone briefed later and someone who missed it. Use the physical result to determine access. | Two runs that both skipped a conversation missed a condition that incorrectly blocked a valid return. Knowledge can change a reply without changing access. |
+| D23 | Distinguish Back, Undo and leaving partial work. Show what leaving would reset and default to staying. A save keeps an eligible action reversible until the player actually uses its result. | A player should know when a choice becomes final. Canceling a preview or writing a save must not commit the change. |
+
 ## Open decisions
 
-Controller feel, final art scale, exact encounter staging, engine, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02 through P04 and the R2 follow-up are complete on paper. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
+Controller feel, final art scale, exact encounter staging, engine, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02 through P05 and the R2 follow-up are complete on paper. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
