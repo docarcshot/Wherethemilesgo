@@ -110,6 +110,12 @@ The creator chose [*Missing Miles*](https://github.com/docarcshot/Wherethemilesg
 
 Keep the repository URL, prior filenames and the permanent project and save keys from D29. Title availability has not been checked for release.
 
+## D35 | H01 release checks
+
+For the [H01 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8127457160), pin scene and node IDs in version control and compare clean exports from the source and a restored checkout. Fresh exports previously generated different per-node IDs. The corrected player ZIP now reproduces byte for byte. Preserve one package manifest per build and keep the game source and test exports outside this coordination repository.
+
+Simulated gamepad events and Linux keyboard tests establish behavior under those conditions. Record actual Windows 11 x64 launch and physical pad observations separately.
+
 ## Open decisions
 
 Controller feel, final art scale, exact encounter staging, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02 through P08 and the R2 follow-up are complete as preproduction studies. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.

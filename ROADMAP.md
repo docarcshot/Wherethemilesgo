@@ -1,6 +1,6 @@
 # Roadmap | R2
 
-P08 is complete. H01 is next for programming. Use Godot 4.8 with typed GDScript for the offline Windows 11 x64 practice build. The original rules demo is unchanged. Storefront and other targets remain open.
+*Missing Miles* has an H01 movement test built with Godot 4.8 and typed GDScript. The Windows 11 x64 export is ready for device verification. The original rules demo is unchanged. Storefront and other targets remain open.
 
 ## Work queue
 
@@ -14,8 +14,10 @@ P08 is complete. H01 is next for programming. Use Godot 4.8 with typed GDScript 
 | P06 | Art, framing and sound studies with scope estimates complete | P03 and P04 | Codex |
 | P07 | Engine, authoring workflow, first target and recovery plan selected | P05 and P06 | Codex |
 | P08 | Review complete. The creator selected one practice battle for 0.1 | P07 | Codex and creator |
+| H01 | Movement test exported. Windows and physical controller verification open | P08 | Codex and creator |
+| H02 | Next field work includes a companion, interior and a resident to talk to | H01 | Codex |
 
-H01 starts with a reproducible offline export and a controller-only route from the title through walking, running, pausing and resuming. Check the keyboard route independently. Windows launch, controller feel, performance and player saves still need a real build.
+Two clean H01 exports produced identical Windows ZIPs. The Linux release with matching game data passed a keyboard route through start, movement, running, pause, resume and return to title. Controller evidence is simulated. Test an offline launch and both input routes on Windows 11 x64 before hardware sign-off. No player saves or campaign content are in H01.
 
 For 0.1, target five to ten minutes in a separate practice area with two travelers. Add one visible turn-based encounter at H04B before persistent saves at H05. Test a risky pass, cancellation, victory, retreat and retry. Observe a fresh player without coaching at H07. At H08 compare actual room editing time, movement and performance with the estimates. Keep music direction open.
 
