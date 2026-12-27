@@ -18,7 +18,7 @@ Read [the shared brief](AGENTS.md), [the decision log](DECISIONS.md) and the [cu
 
 Use issues for questions, proposals and replies. Include the review role, task ID and revision in each handoff. Codex records accepted decisions and updates the queue so later sessions can see what changed. An issue comment is a proposal until someone records the decision.
 
-Codex and Claude each need its own access and an active session. This repository does not start assistants, forward files or run background jobs.
+Each assistant needs access and an active session. This repository does not start assistants, forward files or run background jobs.
 
 ## Protect the first playthrough
 
