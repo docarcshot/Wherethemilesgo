@@ -41,6 +41,16 @@ Time the campaign from the same start to the same stopping point for a direct vi
 | D13 | In P02 and P04, time uninterrupted dialogue separately from forced waits. Four seconds is the current longest scripted wait. Allow longer stillness when it has a purpose, with movement or player-controlled advance where possible. | A player can linger by choice. Several short forced pauses in a row can still feel like one interruption. |
 | D14 | In O05, ask what the player wants to do next before offering any prompts. Record whether they mention someone or a relationship spontaneously. Then ask who it is for. | Finding a destination and caring about it are separate outcomes. Use four of five spontaneous answers as a reason to keep the current staging. If fewer do so, review the scene and retest. |
 
+## P03 | Spatial review
+
+The [first-hour discussion](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8115634491) set up a paper check of route length, cue visibility and the approach to the first battle. The working maps remain private.
+
+| ID | Decision | Reason |
+| --- | --- | --- |
+| D15 | In P03 and P05, compare both walks between the same endpoints and count map transitions separately. | A short return path helps only if players recognize it on approach. Loading time is still unknown. |
+| D16 | Start the P04 camera study at 320 by 180 with 16-pixel tiles. Compare the 20-pixel alternative and test offsets when a cue is cropped. | More cues fit in the initial view at the smaller scale. Foreground art, readable sprites and controller focus still need testing. |
+| D17 | Keep the P02 estimate for the first command provisional. In P04 and the first build, measure movement, orientation, reading and decision time separately. | Shortening the physical approach alone saves about ten seconds at the assumed speed. |
+
 ## Open decisions
 
-Controls, camera behavior, exact encounter staging, engine, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02 and the R2 follow-up are complete on paper. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
+Controls, camera behavior, exact encounter staging, engine, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02, the R2 follow-up and P03 are complete on paper. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.

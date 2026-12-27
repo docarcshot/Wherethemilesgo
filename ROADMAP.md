@@ -1,6 +1,6 @@
 # Roadmap | R2
 
-Preproduction is at P03 and P04. The structural review and first-hour design are complete on paper. A short rules demonstration exists. Programming starts after P08. The engine and release platform remain open.
+P03 is complete on paper. P04 is next for controller input and camera behavior. A short rules demonstration exists. Programming starts after P08. The engine and release platform remain open.
 
 ## Work queue
 
@@ -8,14 +8,14 @@ Preproduction is at P03 and P04. The structural review and first-hour design are
 | --- | --- | --- | --- |
 | P01 | Private structural review complete | Existing outline | Codex with [Claude](https://github.com/docarcshot/Wherethemilesgo/issues/2) |
 | P02 | First-hour paper plan and route review complete | P01 | Codex |
-| P03 | Ready. Sketch a district, indoor spaces, a dungeon and a return route | P02 | Codex |
+| P03 | Spatial atlas and route checks complete on paper | P02 | Codex |
 | P04 | Ready. Map controller input, camera, menus, interruption and recovery | P02 | Codex |
 | P05 | Walk through the trip on paper, including failure and party changes | P03 and P04 | Codex |
 | P06 | Estimate sprite, environment, interface and sound work | P03 and P04 | Codex |
 | P07 | Choose one engine, content workflow and initial target | P05 and P06 | Codex |
 | P08 | Check the opening against the design and agree on the first build | P07 | Codex and creator |
 
-P02 selected a representative trip. Keep the sequence, route names, solutions and maps private. P03 should verify that an approach which skips the first conversation still gives the player a clear view of a repeatable clue. P04 should verify that the player can inspect it, cancel and recover focus with the controller. In P05 trace the same route with a different lineup. Time estimates need a playable build before they can be evaluated. Claude’s R2 review is complete. Codex owns both next tasks.
+The spatial review covered repeatable cues, two ways through the main problem and a shorter return. The route and the original maps stay private. P04 should check the approach from both directions, including when a player skips a conversation. Check focus after cancellation and safe placement when another actor is near a threshold. In P05 trace the full trip with another lineup. Route calculations are design checks. Observed play is still pending. Codex owns the next step.
 
 ## Later milestones
 
