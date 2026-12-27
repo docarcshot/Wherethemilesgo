@@ -1,6 +1,6 @@
 # Roadmap | R2
 
-P07 selected Godot 4.8 with typed GDScript and an offline Windows 11 x64 first target. P08 is the review before programming. The existing rules demo is unchanged. Storefront and other targets remain open.
+P08 is complete. H01 is next for programming. Use Godot 4.8 with typed GDScript for the offline Windows 11 x64 practice build. The original rules demo is unchanged. Storefront and other targets remain open.
 
 ## Work queue
 
@@ -13,16 +13,18 @@ P07 selected Godot 4.8 with typed GDScript and an offline Windows 11 x64 first t
 | P05 | Two paper walkthroughs, party changes and recovery checks complete | P03 and P04 | Codex |
 | P06 | Art, framing and sound studies with scope estimates complete | P03 and P04 | Codex |
 | P07 | Engine, authoring workflow, first target and recovery plan selected | P05 and P06 | Codex |
-| P08 | Ready. Check the opening against the design and agree on the first build | P07 | Codex and creator |
+| P08 | Review complete. The creator selected one practice battle for 0.1 | P07 | Codex and creator |
 
-Codex and the creator own P08. Check the private opening, scope and cost against the intended first five to ten minutes of playable testing. Give the creator a spoiler-free scope with explicit exclusions and a decision on starting H01. The current evidence covers data imports, static layout records, data exports and developer archive recovery. Windows launch, controller feel, running performance and real player saves remain untested. Keep the music direction open.
+H01 starts with a reproducible offline export and a controller-only route from the title through walking, running, pausing and resuming. Check the keyboard route independently. Windows launch, controller feel, performance and player saves still need a real build.
+
+For 0.1, target five to ten minutes in a separate practice area with two travelers. Add one visible turn-based encounter at H04B before persistent saves at H05. Test a risky pass, cancellation, victory, retreat and retry. Observe a fresh player without coaching at H07. At H08 compare actual room editing time, movement and performance with the estimates. Keep music direction open.
 
 ## Later milestones
 
 | Build | Question to answer |
 | --- | --- |
-| 0.1 | Can a player walk, talk, cast, save and return with the controller alone? Watch whether players who skip the first conversation can find the clue at the obstacle. |
-| 0.2 | Does an earned power change both exploration and combat? |
+| 0.1 | Can a player walk, talk, cast, fight, save, quit and return with the controller alone? Watch whether players who skip the first conversation can find the clue at the obstacle. |
+| 0.2 | Does a newly earned power change exploration and a rematch? Check a party change and an older practice save. |
 | 0.3 | Does a finished first hour work without coaching? Observe whether repeat visits and changed lineups produce redundant dialogue. |
 | 0.4 | Can a second region support a different trio without rewriting the core systems? |
 | Campaign | Can the core party finish, and do optional trips feel worthwhile? |

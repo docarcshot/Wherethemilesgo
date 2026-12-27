@@ -94,6 +94,16 @@ The [P06 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issueco
 
 The [title proposal](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8126568109) is suitable for consideration as a working title. “A Map of Missing Miles” remains a candidate pending the creator's direction. No rename or availability determination was made.
 
+## P08 | First playable scope
+
+The [P07 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8126762355) asked how much the controller test should cover. The creator selected one practice battle. These are build decisions. Playtesting is pending.
+
+| ID | Decision | Reason |
+| --- | --- | --- |
+| D31 | Use a separate five to ten minute practice area with two travelers, direct movement, conversation, field magic, one visible turn-based encounter and a saved return. Build the fight at H04B, then persistence at H05. | Test the transition between movement and tactical commands early. Reuse the rules when testing earned abilities and a rematch in 0.2. |
+| D32 | Show an incoming attack, the remaining command and the reaction cost before confirming a pass. Include a case where the receiver still faces damage. | The reference check found 52 catches among 1,038 legal choices. None left the receiver under threat. The consequence was invisible. |
+| D33 | Keep practice and campaign progress separate. Validate the profile, preserve one complete result or the safe prior checkpoint and measure real effort at H08. | A practice save must never grant premature progress. Test interruption, recovery and a fresh launch separately from archive recovery. |
+
 ## Open decisions
 
-Controller feel, final art scale, exact encounter staging, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02 through P07 and the R2 follow-up are complete as preproduction studies. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
+Controller feel, final art scale, exact encounter staging, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02 through P08 and the R2 follow-up are complete as preproduction studies. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
