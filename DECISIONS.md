@@ -27,4 +27,4 @@ A player who understands the mechanism early can act without setting a dialogue 
 
 ## Open decisions
 
-Controls, camera behavior, exact encounter staging, engine, distribution platform and production schedule remain open. The public paper review is recorded. The private review is pending. Record only design outcomes that are safe for the creator to read.
+Controls, camera behavior, exact encounter staging, engine, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. The editorial record stays private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
