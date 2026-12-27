@@ -25,6 +25,8 @@ This is the shared, spoiler-free record. The initial entries summarize the creat
 
 A player who understands the mechanism early can act without setting a dialogue flag. Test whether the clue is discoverable and whether lines feel repetitive in observed play.
 
-## Open decisions
+## P02 | Combat and first-hour pacing\n\nThe first design uses turn-based party commands. Players can inspect a target or consider a combination without enemy turns advancing. Resolve attacks after confirmation and test visible contact on the field. The exact camera layout is open. Measure time to the first usable command separately from total play time.
 
-Controls, camera behavior, exact encounter staging, engine, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. The editorial record stays private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
+Time the campaign from the same start to the same stopping point for a direct visit and one with optional exploration. Keep developer-only demonstrations separate. Reaching an objective early is valid. Before lengthening a short route, check whether it already gives the player enough decisions. Record the first missed clue and the first action attempted without coaching. Verify the timing in a later build.\n\n## Open decisions
+
+Controls, camera behavior, exact encounter staging, engine, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02 is complete on paper. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
