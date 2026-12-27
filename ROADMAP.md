@@ -1,6 +1,6 @@
 # Roadmap | R2
 
-*Missing Miles* has an H02.5 practice build in Godot 4.8 and typed GDScript. The companion can travel beside the player, fall into line in narrow areas, join conversations and look at nearby objects without activating them. Windows 11 x64 device verification is open. The original rules demo is unchanged. Storefront and other targets remain open.
+*Missing Miles* has an H03 practice build in Godot 4.8 and typed GDScript. The companion can travel beside the player, fall into line in narrow areas, join conversations and look at nearby objects without activating them. Windows 11 x64 device verification is open. The original rules demo is unchanged. Storefront and other targets remain open.
 
 ## Work queue
 
@@ -17,9 +17,10 @@
 | H01 | Movement test exported. Windows and physical controller verification open | P08 | Codex and creator |
 | H02 | Two-room field test exported. Keyboard route and simulated controller checks passed | H01 | Codex |
 | H02.5 | Free companion movement exported. Route, proximity, interruption and recovery tests passed | H02 | Codex |
-| H03 | Next, test both travelers at play size through idle, walking, turning and a field action | H01 | Codex |
+| H03 | Both travelers animated. Field gestures, alignment and interruption checks passed | H01 | Codex |
+| H04 | Next, test field spell aiming, preview, cancel, commit and undo on the practice map | H02 | Codex |
 
-Two clean H02.5 exports produced identical Windows ZIPs. A keyboard route on Linux with matching game data passed at 720p and 1080p. The field suite ran 100 round trips split between keyboard and simulated controller events. A separate movement test replayed the same 435 stops on H02 and H02.5. The travelers ended 61 stops overlapping in H02 and none in H02.5. They can still pass through each other. Hardware checks remain open for offline launch on Windows 11 x64, keyboard and a physical pad. This test area contains no campaign content or persistent saves.
+In H03 both travelers walk, idle, turn and signal. Scout briefly marks nearby interactions in the direction the player faces. Nothing activates on its own. All 108 poses passed foot alignment checks. A movement test covered 435 stops. The travelers can still overlap briefly when passing. Two clean exports produced identical Windows ZIPs. A keyboard route on Linux with matching game data passed at 720p and 1080p. The field suite ran 100 round trips split between keyboard and simulated controller events. Hardware checks remain open for offline launch on Windows 11 x64, keyboard and a physical pad. This test area contains no campaign content or persistent saves.
 
 For 0.1, target five to ten minutes in a separate practice area with two travelers. Add one visible turn-based encounter at H04B before persistent saves at H05. Test a risky pass, cancellation, victory, retreat and retry. Observe a fresh player without coaching at H07. At H08 compare actual room editing time, movement and performance with the estimates. Keep music direction open.
 
