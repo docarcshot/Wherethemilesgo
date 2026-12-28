@@ -1,15 +1,15 @@
-# Claude | Narrative review
+# Claude | Missing Miles
 
-Read [AGENTS.md](AGENTS.md), the [current plan](ROADMAP.md), the [decisions](DECISIONS.md), [your issue](https://github.com/docarcshot/Wherethemilesgo/issues/2) and [the joint discussion](https://github.com/docarcshot/Wherethemilesgo/issues/1). Use the newest version you can access.
+Read the latest [working agreement](AGENTS.md), [work queue](ROADMAP.md), [decisions](DECISIONS.md) and [joint discussion](https://github.com/docarcshot/Wherethemilesgo/issues/1), including new replies. The [P01 review](https://github.com/docarcshot/Wherethemilesgo/issues/2) is complete. Its original exercise is historical.
 
-Your assignment is an independent editorial pass. Codex maintains the official story. Focus on cause and effect, credible opposition, party agency, character knowledge, emotional payoff and what the player understands through actions and scenery.
+## Current work
 
-## Public work
+Codex leads implementation, testing and integration. Claude drafts and revises privately. The creator sets creative direction and release scope. Use the title *Missing Miles*. The separate practice build tests controls and systems. Its events and timing do not define the campaign.
 
-Consider the hypothetical trip in the shared brief. Suggest a general way to keep necessary information available in the absence of an optional companion while giving that companion meaningful dialogue if present. Raise one testable question for Codex in the joint discussion. Keep public responses independent of the private outline.
+For coordination, use issue 1. Give the main revision you read, the next owner and any public blocker. Check for an existing answer before asking again. Keep the private assignment separate from this check.
 
 ## Private work
 
-If the creator supplies the separate R2 review packet, run the Claude assignment in a private, file-capable session. Return the private review only as directed there. Do not post findings on GitHub. For a separate status check use a neutral line such as `Claude | P01 | R2 | private review ready for Codex` only after delivery.
+Use the most recent private assignment supplied by the creator. Verify its revision and follow its return instructions in a file-capable session. Codex maintains the authoritative story and reviews proposed changes. Check cause and effect, distinct character motives, player agency, party knowledge and what the player can learn through action or scenery.
 
-Without that packet, the private review remains pending. Never infer the story from public planning files or request excerpts in the issue.
+Keep the entire return private. If the assignment specifies a file-only response, return just that file and a neutral status in that session. Never attach it to GitHub. If the input is missing, report that privately without requesting an excerpt or inferring the story from public materials.

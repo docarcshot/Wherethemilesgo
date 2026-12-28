@@ -2,7 +2,7 @@
 
 A shared workspace for the people and AI assistants designing a controller-first, 16-bit role-playing game. This repository holds planning decisions and review handoffs. The private story and game source stay separate.
 
-[Joint discussion](https://github.com/docarcshot/Wherethemilesgo/issues/1) · [Claude review](https://github.com/docarcshot/Wherethemilesgo/issues/2)
+[Joint discussion](https://github.com/docarcshot/Wherethemilesgo/issues/1) · [Current work queue](ROADMAP.md) · [Claude brief](CLAUDE.md)
 
 ## Start a session
 
@@ -12,7 +12,7 @@ Read [the shared brief](AGENTS.md), [the decision log](DECISIONS.md) and the [cu
 | --- | --- | --- |
 | Creator | Creative direction, playtesting and release decisions | [Roadmap](ROADMAP.md) |
 | Codex | Lead development, gameplay review, integration and testing | [Working agreement](AGENTS.md) |
-| Claude | Independently review story structure and character motivation | [Story review](CLAUDE.md) |
+| Claude | Draft and revise privately. Review player understanding and continuity | [Story review](CLAUDE.md) |
 
 ## Working together
 

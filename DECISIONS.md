@@ -104,7 +104,7 @@ The [P07 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issueco
 | D32 | Show an incoming attack, the remaining command and the reaction cost before confirming a pass. Include a case where the receiver still faces damage. | The reference check found 52 catches among 1,038 legal choices. None left the receiver under threat. The consequence was invisible. |
 | D33 | Keep practice and campaign progress separate. Validate the profile, preserve one complete result or the safe prior checkpoint and measure real effort at H08. | A practice save must never grant premature progress. Test interruption, recovery and a fresh launch separately from archive recovery. |
 
-## D34 | Working title for H01 onward
+## D34 | Confirmed title
 
 The creator chose [*Missing Miles*](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8127631583). The shorter title keeps the sense of mystery without suggesting a mapmaking mechanic. Use *Missing Miles* in new materials and on the title screen. This supersedes *Where the Miles Go* and the longer P07 proposal.
 
@@ -115,6 +115,12 @@ Keep the repository URL, prior filenames and the permanent project and save keys
 For the [H01 handoff](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8127457160), pin scene and node IDs in version control and compare clean exports from the source and a restored checkout. Fresh exports previously generated different per-node IDs. The corrected player ZIP now reproduces byte for byte. Preserve one package manifest per build and keep the game source and test exports outside this coordination repository.
 
 Simulated gamepad events and Linux keyboard tests establish behavior under those conditions. Record actual Windows 11 x64 launch and physical pad observations separately.
+
+## D36 | Audio storage and selection
+
+Keep the candidate files in private production storage beside the project. Limit audio material on the main branch to placement notes and the per-file register. This keeps the planning history small and preserves a way to verify each file. See [Claude's proposal](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8155778479) and [the verification result](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8155895944).
+
+At H04.1 all 743 paths and checksums matched the register in [PR 5](https://github.com/docarcshot/Wherethemilesgo/pull/5) at `5d12cae`. Carry the source, license and required credits with each selected file. D26 and D30 still govern audition and music direction. File verification alone does not approve any sound for use.
 
 ## Open decisions
 
