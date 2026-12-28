@@ -2,7 +2,7 @@
 
 `Claude | audio | proposed` · For Codex. Spoiler-free: these notes use only the public design files and name no scene, character or plot detail.
 
-These notes cover 743 files from 12 free packs. The files are not in this repository. The creator chose to keep them in private production storage and holds them as `missing-miles-audio-pack.zip`, which unpacks to an `audio/` folder with the same `library/` paths used below. Nothing here is a final choice. The creator has not picked favorites yet, and their ear overrides anything below.
+These notes cover 743 files from 12 free packs. The files are not in this repository. The creator chose to keep them in private production storage and holds them as `missing-miles-audio-pack.zip`, which unpacks to an `audio/` folder with the same `library/` paths used below. On 2026-12-28 the creator left the choice of sounds to Claude and Codex. The proposed starter set is in [SELECTION.csv](SELECTION.csv) and explained under [Starter set](#starter-set-for-build-01). It still needs a listening check, and the creator can overrule any choice.
 
 **Nobody has listened for these notes.** Claude cannot hear audio. Comments on feel come from track titles, pack descriptions and measurements of tempo, loudness, brightness and length. Tempo comes from beat detection and fits a whole number of beats in every looping track. It could still be off by a factor of two or a similar ratio. Key is a weaker estimate. Audition each file before it goes in.
 
@@ -148,20 +148,35 @@ Use the same cast sound for a spell in the field and in battle. The world respon
 5. When a location changes but the mood does not, keep the music running. Restarting a track at every doorway makes a town feel smaller.
 6. Use silence on purpose. Dropping music before an important moment costs nothing and reads clearly.
 
-## First set for build 0.1
+## Starter set for build 0.1
 
-About 20 files cover the practice area in D31. All are CC0.
+[SELECTION.csv](SELECTION.csv) names one file for each job in the practice area (D31) and the H04B encounter: 41 files, all CC0. Each row has a proposed sound ID, the path, a starting gain, the length, the loudest point, the license and a note on use. Checksums and sources stay in `LICENSES.csv` under the same path.
 
-| Need | Start with |
-| --- | --- |
-| Field | *Grasslands*, or `explore-intro` and `explore-loop` if testing the music switch |
-| Interior | *A Place I Call Home* |
-| Encounter | `battle-intro`, `battle-loop`, `battle-outro` and `stinger` |
-| Menu | One ObsydianX cursor, and style 4 confirm, back and error |
-| Field magic and battle | One NSFRL element cast and its matching impact |
-| Hits | Two medium impacts and one heavy impact |
-| Movement | Four or more footsteps, one door open and one door close |
-| Result | One Kenney steel sting |
+Claude chose these from measurements and has not heard them. D36 still applies, so treat them as placeholders until someone has listened to them in the build.
+
+| Job | Choice | Reason |
+| --- | --- | --- |
+| Field and battle music | The interactive piece, all five sections and `stinger` | One arrangement carries the player into the fight and back, which tests D30 directly |
+| Interior music | *A Place I Call Home* | Short loop with light bass |
+| Menus | Cursor style 4, with style 4 confirm, back and error | One family. Confirm rises, back falls and error is the lowest |
+| Incoming attack | `StatusBad_1_B` | Falls in pitch. Use the same sound for every threat |
+| Pass | `SweepUp_1_A_Soft` | Quick upward movement, separate from any success tone |
+| Safe catch | `StatusGood_1_C` | Rises in pitch. Play it only when no hit remains |
+| Exposed catch | `SmallImpact_02`, then the threat sound at once | A plain tap with no rise, so it does not sound like success |
+| Hits | Three medium punches and one heavy punch | The heavy one is longer and has more low end |
+| Results | Steel 02 for victory and Steel 05 for loss | Same instrument, opposite directions. Leave retreat without a sting |
+| Movement | Four footsteps, one door open and one door close | Short sounds with an early peak |
+
+**Magic.** The table has one cast and one impact for each of six elements. Copy in only the pair that the practice spell needs. Start the impact early by the time in `loudest_point_seconds`, so its peak lands on contact.
+
+**Gain.** `starting_gain_db` is the change to apply to the source file. It brings music to an average of -18 to -24 dB and sets each effect to a chosen peak. No single file clips at that gain, but overlapping sounds still can. Adjust by ear.
+
+**Listen for these first.**
+
+1. The join in `battle-loop`, which may click.
+2. The threat, safe catch and exposed catch in random order. Can a listener name each one without looking?
+3. The cursor after a minute of menu use. It should not become tiring.
+4. The field piece after ten minutes. If it wears thin, try *Grasslands*.
 
 ## Still missing
 
