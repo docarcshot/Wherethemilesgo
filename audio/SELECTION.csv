@@ -1,0 +1,42 @@
+sound_id,file,starting_gain_db,seconds,loudest_point_seconds,author,license,use
+music.field_intro,library/music/junkala-interactive/sections/explore-intro.ogg,-9.0,40.0,,Juhani Junkala,CC0 1.0,Play once on entering the field
+music.field_loop,library/music/junkala-interactive/sections/explore-loop.ogg,-10.7,64.0,,Juhani Junkala,CC0 1.0,Loop. Switch to battle_intro on the next two-second step
+music.battle_intro,library/music/junkala-interactive/sections/battle-intro.ogg,-11.0,16.0,,Juhani Junkala,CC0 1.0,Play once
+music.battle_loop,library/music/junkala-interactive/sections/battle-loop.ogg,-11.1,16.0,,Juhani Junkala,CC0 1.0,Loop. Try a 5 to 10 ms crossfade at the join
+music.battle_outro,library/music/junkala-interactive/sections/battle-outro.ogg,-8.1,32.0,,Juhani Junkala,CC0 1.0,"Play once after the result, then return to field_loop"
+music.battle_sting,library/music/junkala-interactive/stinger.wav,-1.7,9.0,,Juhani Junkala,CC0 1.0,Layer over the switch into battle
+music.interior,library/music/junkala-calm/Calm1 - A Place I Call Home.ogg,-3.6,46.45,,Juhani Junkala,CC0 1.0,Loop
+ui.cursor,library/menus/obsydianx/Cursor_tones/cursor_style_4.wav,11.7,0.71,0.03,ObsydianX,CC0 1.0,"Shortest usable cursor tone. Restart it, do not layer it"
+ui.confirm,library/menus/obsydianx/Confirm_tones/style4/confirm_style_4_005.wav,2.9,1.17,0.1,ObsydianX,CC0 1.0,Tone rises. Play only when an action commits
+ui.back,library/menus/obsydianx/Back_tones/style4/back_style_4_003.wav,4.6,0.97,0.03,ObsydianX,CC0 1.0,Tone falls. Use for cancel
+ui.error,library/menus/obsydianx/Error_tones/style4/error_style_4_001.wav,5.4,1.08,0.06,ObsydianX,CC0 1.0,Lowest of the menu tones
+ui.saved,library/magic/nsfrl/StatusGood_1_D_Echo.wav,0.5,1.71,0.06,NSFRL (Taylor Nickens),CC0 1.0,"For H05, after the save is confirmed written"
+battle.threat,library/magic/nsfrl/StatusBad_1_B.wav,8.6,1.71,0.06,NSFRL (Taylor Nickens),CC0 1.0,Tone falls. Use for every incoming attack
+battle.pass,library/magic/nsfrl/SweepUp_1_A_Soft.wav,-0.6,0.43,0.25,NSFRL (Taylor Nickens),CC0 1.0,Movement of the pass
+battle.catch_safe,library/magic/nsfrl/StatusGood_1_C.wav,2.6,1.71,0.11,NSFRL (Taylor Nickens),CC0 1.0,Tone rises. Play only if no hit remains
+battle.catch_exposed,library/combat/untamedpixels-150/01_combat_melee/SmallImpact_02_s01.wav,-3.3,0.17,0.0,Cosmo Myzrail Gorynych,CC0 1.0,Neutral tap with no rise. Follow at once with battle.threat
+battle.hit_light_1,library/combat/untamedpixels-150/01_combat_melee/impact_punch_medium_000_48kHz_16bit_0.36s_bd322da3_s02.wav,-6.9,0.36,0.03,Kenney,CC0 1.0,Pick at random
+battle.hit_light_2,library/combat/untamedpixels-150/01_combat_melee/impact_punch_medium_001_48kHz_16bit_0.35s_bfeb7339_s02.wav,-6.9,0.35,0.03,Kenney,CC0 1.0,Pick at random
+battle.hit_light_3,library/combat/untamedpixels-150/01_combat_melee/impact_punch_medium_003_48kHz_16bit_0.36s_a434f34d_s02.wav,-7.1,0.36,0.03,Kenney,CC0 1.0,Pick at random
+battle.hit_heavy,library/combat/untamedpixels-150/01_combat_melee/impact_punch_heavy_000_48kHz_16bit_0.65s_8fb58ba7_s02.wav,-4.0,0.65,0.02,Kenney,CC0 1.0,Lower and longer than the light hits
+sting.victory,library/jingles/kenney/Steel jingles/jingles_STEEL02.ogg,-7.2,1.39,0.37,Kenney,CC0 1.0,"Tone rises, about one second"
+sting.setback,library/jingles/kenney/Steel jingles/jingles_STEEL05.ogg,-9.8,0.94,0.16,Kenney,CC0 1.0,"Tone falls. Use for loss, not for retreat"
+sting.find,library/jingles/kenney/Pizzicato jingles/jingles_PIZZI02.ogg,-8.1,0.96,0.14,Kenney,CC0 1.0,Small discoveries
+world.step_1,library/world/kenney-rpg-audio/footstep00.ogg,-22.3,0.25,0.03,Kenney,CC0 1.0,Pick at random without repeats
+world.step_2,library/world/kenney-rpg-audio/footstep01.ogg,-22.2,0.28,0.04,Kenney,CC0 1.0,Pick at random without repeats
+world.step_3,library/world/kenney-rpg-audio/footstep02.ogg,-20.8,0.24,0.02,Kenney,CC0 1.0,Pick at random without repeats
+world.step_4,library/world/kenney-rpg-audio/footstep08.ogg,-22.7,0.26,0.01,Kenney,CC0 1.0,Pick at random without repeats
+world.door_open,library/world/kenney-rpg-audio/doorOpen_1.ogg,-14.6,0.92,0.2,Kenney,CC0 1.0,On input
+world.door_close,library/world/kenney-rpg-audio/doorClose_2.ogg,-11.6,0.61,0.06,Kenney,CC0 1.0,After the screen change
+magic.water_cast,library/magic/nsfrl/Spell_Water_2.wav,3.2,1.71,0.38,NSFRL (Taylor Nickens),CC0 1.0,Same cast in field and battle
+magic.water_impact,library/combat/untamedpixels-150/04_magic_spells/Water Spell Impact 4_s06.wav,-6.6,1.88,0.5,lentikula,CC0 1.0,Start early so the peak meets contact. Lower by 3 to 6 dB in the field
+magic.ice_cast,library/magic/nsfrl/Spell_Ice_3.wav,5.4,1.71,0.53,NSFRL (Taylor Nickens),CC0 1.0,Same cast in field and battle
+magic.ice_impact,library/combat/untamedpixels-150/04_magic_spells/Ice Spell Impact 5_s06.wav,-6.9,1.8,0.22,lentikula,CC0 1.0,Start early so the peak meets contact. Lower by 3 to 6 dB in the field
+magic.fire_cast,library/magic/nsfrl/SPell_Fire_5.wav,-1.2,1.71,0.32,NSFRL (Taylor Nickens),CC0 1.0,Same cast in field and battle
+magic.fire_impact,library/combat/untamedpixels-150/04_magic_spells/Fire Spell Impact 4_s06.wav,-6.6,1.88,0.22,lentikula,CC0 1.0,Start early so the peak meets contact. Lower by 3 to 6 dB in the field
+magic.wind_cast,library/magic/nsfrl/Spell_Wind_5.wav,8.0,1.71,0.37,NSFRL (Taylor Nickens),CC0 1.0,Same cast in field and battle
+magic.wind_impact,library/combat/untamedpixels-150/04_magic_spells/Wind Spell Impact 3_s07.wav,-7.1,3.25,0.4,lentikula,CC0 1.0,Start early so the peak meets contact. Lower by 3 to 6 dB in the field
+magic.earth_cast,library/magic/nsfrl/Spell_Earth_1.wav,-2.9,1.71,0.28,NSFRL (Taylor Nickens),CC0 1.0,Same cast in field and battle
+magic.earth_impact,library/combat/untamedpixels-150/04_magic_spells/Earth Spell Impact 4_s07.wav,-7.2,1.88,0.28,lentikula,CC0 1.0,Start early so the peak meets contact. Lower by 3 to 6 dB in the field
+magic.electric_cast,library/magic/nsfrl/Spell_Electric_5.wav,-3.3,1.71,0.45,NSFRL (Taylor Nickens),CC0 1.0,Same cast in field and battle
+magic.electric_impact,library/combat/untamedpixels-150/04_magic_spells/Lightning Spell Impact 1_s06.wav,-6.6,3.68,1.25,lentikula,CC0 1.0,Start early so the peak meets contact. Lower by 3 to 6 dB in the field
