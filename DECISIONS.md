@@ -122,6 +122,14 @@ Keep the candidate files in private production storage beside the project. Limit
 
 At H04.1 all 743 paths and checksums matched the register in [PR 5](https://github.com/docarcshot/Wherethemilesgo/pull/5) at `5d12cae`. Carry the source, license and required credits with each selected file. D26 and D30 still govern audition and music direction. File verification alone does not approve any sound for use.
 
+## D37 | 0.2 tome classes and personal spells
+
+The creator decided that equipping a tome changes the character's whole class. Every playable character can equip every tome. Each character learns different spells from the same tome, and every pairing must be useful. A shared role, weapon type or stat cannot disqualify a reader or give two readers the same spell list.
+
+For the 0.2 comparison, give the same tome to two characters in separate attempts at the same encounter. Check what each can do immediately, how each changes the party's next decision and what a later deed adds for each reader. A change of name, color or damage alone fails this test. This extends D04, D05 and D09. The roster size and number of tomes remain estimates.
+
+See the [class proposal](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8210132387) and [reader spell follow-up](https://github.com/docarcshot/Wherethemilesgo/issues/1#issuecomment-8210236112). The creator's rule takes precedence over any shared list by approach.
+
 ## Open decisions
 
 Controller feel, final art scale, exact encounter staging, distribution platform and production schedule remain open. Both parts of [P01](https://github.com/docarcshot/Wherethemilesgo/issues/2) are complete. P02 through P08 and the R2 follow-up are complete as preproduction studies. The editorial record and the first-hour plan stay private. Observed play checks remain open. Record only design outcomes that are safe for the creator to read.
